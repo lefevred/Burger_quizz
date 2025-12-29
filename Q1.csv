@@ -1,0 +1,111 @@
+V;generique;;;;
+V;nuggets;3 questions par équipe<br>en alternance;;;
+N;Jean-claude Vandamme à déclaré : Je suis fasciné par l'air. Si vous enlevez l'air du ciel, alors...;Il n'y a plus d'air.;On serait dead et plus alive;Tous les oiseaux tomberaient par terre;Il faudrait aller vivre sous l'eau.
+N;Romy Schneider à joué;Sissi;Oui-oui;Non-non;Peut-être
+N;Laquelle de ces affirmations est correcte;Jean-marc Barr a tenu un bar;Claude Moine (alias Eddy Mitchell) a été moine;Jean-pierre Pernaud ne boit que du Pernod;Angelina Jolie est jolie
+N;Ok, c'est relou, mais j'aime bien.<br>Où n'y a-t il pas de contrepétrie ?;Les nouilles cuisent au jus de cane;Le pont neuf fait soixante pieds;Les laborieuses populations du Cap;Il y a deux couilles sous la bite
+N;Batman est en embrouille avec :;Le roi de carreau;Le valet de pique;Le joker;L'as de trèfle
+N;Qu'est-ce que Mc Do a fait pour calmer les indépendantistes bretons;Mis une coiffe bretonne à Ronald Mc Donald;Sorti un big mac aux moules;Traduit les menus en vieux breton;Sorti un happy meal Bécassine
+N;Qu'est-ce que j'ai mangé le 8 février 1987;Rien, j'étais bourré la veille;Une demi noix de cajou;Mon meilleur ami;Même moi je m'en souviens pas
+N;Pour quelle raison un chauffeur de taxi peut refuser de me prendre;Parce qu'il est pas pédé;Parce que j'ai une sale gueule;Parce que je parle trop;Parce que je veux suivre un convois funéraire
+N;Quelle est l'origine du mot Pétanque ?;C'est la contraction de l'expression : Alors, tu pètes, enculé ?;De pet-de-tank qui veut pas dire grand chose;Des 'pieds tankées' qui veut dire pieds joints en provencal;Du nom de la ville de Petank en Pologne
+N;La kokologie, c'est :;L'étude des clowns et de leur gestuelle;L'étude des sens cachés du comportement;L'étude du langage des perroquets;L'étude des effets nocifs de la coke
+N;Parmi ces créatures, laquelle n'a pas de cerveau;Le président de la république;Un chiwawa qui a trop bu;Une étoile de mer;Francois Bayrou
+N;De quoi avait peur Napoléon ?;Des chats; De ne plus avoir de Kronenbourg dans son frigo;Des anglais et de leur bouffe;De rien bordel, c'était un héros français
+N;Le crabe violoniste s'appelle ainsi, parce que :;il ressemble à Catherine Lara;Il émet des grincements à marée basse;sa pince gauche est plus développée que la droite, un peu comme Catherine Lara;c'est le plat préféré de Catherine Lara
+I;Le crabe violoniste;C'est ressemblant non ?;img/crabe.png;
+V;sel-ou-poivre;Au plus rapide, en cas de mauvaise réponse, le miam va a l'équipe qui en a le moins, ou alors, c'est moi qui choisit;;;
+S;sel-ou-poivre;<u>Exemple :</u><br>un mec bourré, jean-claude bourret ou les 2;il trop bu : un mec bourré<br>il dit souvent n'importe quoi : les 2<br>il voit des ovnis partout : Jean claude bourret.;;
+S;Sissi, oui-oui, ou les 2;Impératrice;;;
+S;Sissi, oui-oui, ou les 2;Vit dans un monde merveilleux;;
+S;Sissi, oui-oui, ou les 2;A vraiment existé;;
+S;Sissi, oui-oui, ou les 2;est mariée;;
+S;Sissi, oui-oui, ou les 2;Potiron;;
+S;Sissi, oui-oui, ou les 2;Romy schneider;;
+S;Sissi, oui-oui, ou les 2;vous fait perdre au ni oui ni non;;
+S;Batman, Goldman, ou les 2;Né en 39, à Gotham;;
+S;Batman, Goldman, ou les 2;Il perd ses cheveux;;
+S;Batman, Goldman, ou les 2;Milliardaire;;
+S;Batman, Goldman, ou les 2;est un super héros;;
+S;Batman, Goldman, ou les 2;Il suffira d'un signe;;
+S;Batman, Goldman, ou les 2;Il a passé son enfance à montrouge;;
+S;Batman, Goldman, ou les 2;il ne se prend pas pour une chauve souris;;
+V;menus;;;;
+L;Menu 1 : PALINDROME;Menu 2 : ANIMAUX EXTRAORDINAIRES;Menu 3 : La liturgie de messe avec plein de détails ennuyeux;Menu 4 : DEVISES;Menu 5 : CLASSE X
+M;Menu 1 : PALINDROME;Donnez un prénom qui soit un palindrome;;;
+M;Menu 1 : PALINDROME;Donnez un nom de ville qui soit un palindrome;;;
+M;Menu 1 : PALINDROME;Donnez une années qui soit un palindrome;;;
+M;Menu 1 : PALINDROME;Donnez un nom de groupe de musique qui soit un palindrome;;;
+M;Menu 1 : PALINDROME;Donnez un nom de magazine qui soit un palindrome;;;
+M;Menu 1 : PALINDROME;Donnez un nom d'un accessoire de gendarmerie qui soit un palindrome;;;
+M;Menu 2 : ANIMAUX EXTRAORDINAIRES;Quelle créature mythique se nomme scientifiquement Nessiteras rhombopteryx ?;;;
+M;Menu 2 : ANIMAUX EXTRAORDINAIRES;Quel est le nom du monstre femelle crachant des flammes avec un corps de chèvre, une tête de lion et un corps de dragon ?;;;
+M;Menu 2 : ANIMAUX EXTRAORDINAIRES;Quel animal est une combinaison entre une loutre, un canard, et un autre truc bizarre ?;;;
+M;Menu 2 : ANIMAUX EXTRAORDINAIRES;Dans 20 000 lieues sous les mers, quel animal attaque le Nautilus ?
+M;Menu 2 : ANIMAUX EXTRAORDINAIRES;Quel est le nom de la chasse imaginaire, consacrée à un animal imaginaire ?
+M;Menu 2 : ANIMAUX EXTRAORDINAIRES;Quel est le nom de l'animal géant, cousin du kinder suprise, creux et en bois ?
+M;Menu 3 : La liturgie de messe avec plein de détails ennuyeux;Où sont conservées les saintes hosties ?;;;
+M;Menu 3 : La liturgie de messe avec plein de détails ennuyeux;Où s'effectue la liturgie eucharistique ?;;;
+M;Menu 3 : La liturgie de messe avec plein de détails ennuyeux;Dans quelle position doit-on être lors de la lecture de l'Epître ?;;;
+M;Menu 3 : La liturgie de messe avec plein de détails ennuyeux;Dans une abbaye, qui se tient au niveau des stalles ?;;;
+M;Menu 3 : La liturgie de messe avec plein de détails ennuyeux;Qu'est-ce que le lectionnaire ?;;;
+M;Menu 3 : La liturgie de messe avec plein de détails ennuyeux;Quel est le nom du clerc qui officie pendant l'offertoire ?;;;
+M;Menu 4 : DEVISES;Vrai ou faux : la devise de Andorre est : touche moi si tu ose.;;;;
+M;Menu 4 : DEVISES;Vrai ou faux : la devise de Cuba est : la langouste de Cuba, c'est la plus extra;;;;
+M;Menu 4 : DEVISES;Vrai ou faux : la devise du Bangladesh est : On a faim.;;;;
+M;Menu 4 : DEVISES;Quel pays à pour devise : L'amour de la liberté nous amena ici ?;;;;
+M;Menu 4 : DEVISES;Quelle est la devise de la grande bretagne ?;;;;
+M;Menu 4 : DEVISES;Vrai ou faux : la devise de Rocco Siffredi est :<br>Je te conseille de mordre ce bout de bois;;;;
+M;Menu 5 : CLASSE X;Quel est l'acteur principal du film Malcom X ?;;;;
+M;Menu 5 : CLASSE X;Quels sportifs sont en compétition dans les X-Games ?;;;;
+M;Menu 5 : CLASSE X;Vrai ou Faux : Le célèbre coureur automobile Jacky Ickx a choisi ce nom pour garder l'anonymat ?;;;;
+M;Menu 5 : CLASSE X;Qui présentait Temps X ?;;;;
+M;Menu 5 : CLASSE X;Qui est Vanina Icks ?;;;;
+M;Menu 5 : CLASSE X;Qui a réalisé Asterix et Obélix Mission Cléopatre ?;;;;
+V;addition;3 miams par bonne réponse<br>au plus rapide !<br>Mauvaise réponse : le miam va à l'équipe qui en a le moins.<br>ou pas.;;;
+A;Dans la famille Jones, je voudais...<br><br>;Le père archéologue mais en bibliothèque;;
+A;Dans la famille Jones, je voudais...<br><br>;Le fils archéologue qui fouette beaucoup;;
+A;Dans la famille Jones, je voudais...<br><br>;Celui qui a produit Mickaël Jackson;;
+A;Dans la famille Jones, je voudais...<br><br>;L'annuaire (prononcé à l'américaine);;
+A;Dans la famille Jones, je voudais...<br><br>;Il donnait, avec JJ Goldman;;
+A;Dans la famille Jones, je voudais...<br><br>;C'est qui l'agent K des hommes en noir ?;;
+A;Bac "I" : des mots qui commencent par "i"<br><br>;Un pays en 4 lettres;;
+A;Bac "I" : des mots qui commencent par "i"<br><br>;3 films de Sergio Léone;;
+A;Bac "I" : des mots qui commencent par "i"<br><br>;Un super héros qui ne soit pas en collants;;
+A;Bac "I" : des mots qui commencent par "i"<br><br>;Une phrase sans intérêt;;
+A;Bac "I" : des mots qui commencent par "i"<br><br>;Un objet immangeable;;
+A;Bac "I" : des mots qui commencent par "i"<br><br>;Un groupe de musique inssuportable;;
+A;Dans la famille Martin, je voudrais...<br><br>;Celui qui bossait le dimanche;;
+A;Dans la famille Martin, je voudrais...<br><br>;Celui qui compte jusqu'à 3 en espagnol en se trémoussant;;
+A;Dans la famille Martin, je voudrais...<br><br>;Celui qui fabrique des machines à laver;;
+A;Dans la famille Martin, je voudrais...<br><br>;Celui qui joue avec Jerry Lewis;;
+A;Dans la famille Martin, je voudrais...<br><br>;Celui qui fait des films de gangsters avec De Niro;;
+A;Dans la famille Martin, je voudrais...<br><br>;Celui qui est un oiseau et qui pèche;;
+A;La réponse est un monstre<br><br>;Il habite dans un lac;;
+A;La réponse est un monstre<br><br>;Il habite un château dans les Carpates et suce du sang la nuit;;
+A;La réponse est un monstre<br><br>;Il habite Notre-Dame;;
+A;La réponse est un monstre<br><br>;Il est poilu et grimpe sur l'empire state building;;
+A;La réponse est un monstre<br><br>;Il a des grands pieds et habite l'himalaya;;
+A;La réponse est un monstre<br><br>;Il a des grands pieds et faisait du judo chez les poids lourds;;
+A;La réponse est peut-être bien dans la question<br><br>;De quel état américain était originaire Tex Avery ?;;;
+A;La réponse est peut-être bien dans la question<br><br>;Dans "L'ours de Jean-Jacques Annaud" combien y a-t-il de N ?;;;
+A;La réponse est peut-être bien dans la question<br><br>;Dans "Les dix commandements" de Cécile B De Mille, quel est le prénom du réalisateur ?;;;
+A;La réponse est peut-être bien dans la question<br><br>;Sylvester Stallone a écrit "Rocky", mais quel est le vrai prénom de Grosminet ?;;;
+A;La réponse est peut-être bien dans la question<br><br>;Dans quel journal travaille Fantasio, l'ami de Spirou ?;;;
+A;La réponse est peut-être bien dans la question<br><br>;Combien y a-t-il de meurtres dans "Seven" ?;;;
+A;On connait la chanson, question en "où"<br><br>;Où Eddy mitchell écoutait le disk jokey, dans une voiture qui l'emportait ?;;;
+A;On connait la chanson, question en "où"<br><br>;Où la misère serait-elle moins pénible ?;;;
+A;On connait la chanson, question en "où"<br><br>;Où Peut-on me laisser zoom zoom zé ?;;;
+A;On connait la chanson, question en "où"<br><br>;Où le groupe Niagara fait-il l'amour ?;;;
+A;On connait la chanson, question en "où"<br><br>;Où Charles Aznavour se voyait déjà ?;;;
+V;burger-mort;10 questions, 10 réponses<br>mais... après !;;;
+B;1 - Dans quelle ville habite-tu ?;;;;
+B;2 - Combien font 3 x 2 - 6 ?;;;;
+B;3 - Comment s'appelle la crème blanche sucrée qu'on met sur les fraises ?;;;;
+B;4 - Combien de pattes à un chat normal ?;;;;
+B;5 - As-tu envie de te gratter en ce moment ?;;;;
+B;6 - Quel transport en commun circule sous Paris ?;;;;
+B;7 - A quel bras je porte ma montre ?;;;;
+B;8 - Quel est le contraire de bien ?;;;;
+B;9 - Quel animal avec des grandes oreilles manges des carottes ?;;;;
+B;10 - Comment dit-on "je perds" au passé composé ?;;;;
